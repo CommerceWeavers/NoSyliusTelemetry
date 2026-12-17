@@ -7,9 +7,17 @@
     "php": "^8.0",
     "symfony/dependency-injection": "^5.4 || ^6.0 || ^7.0 || ^8.0"
   },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+  },
   "autoload": {
     "psr-4": {
       "Sylius\\Telemetry\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Sylius\\Telemetry\\Tests\\": "tests/"
     }
   },
   "replace": {
