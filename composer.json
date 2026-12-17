@@ -4,12 +4,22 @@
   "description": "Telemetry deintegration for official Sylius plugins",
   "license": "MIT",
   "require": {
-    "php": "^8.0",
+    "php": "^8.1",
     "symfony/dependency-injection": "^5.4 || ^6.0 || ^7.0 || ^8.0"
+  },
+  "require-dev": {
+    "doctrine/dbal": "^3.6 || ^4.0",
+    "doctrine/orm": "^2.17 || ^3.0",
+    "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
   },
   "autoload": {
     "psr-4": {
       "Sylius\\Telemetry\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Sylius\\Telemetry\\Tests\\": "tests/"
     }
   },
   "replace": {
