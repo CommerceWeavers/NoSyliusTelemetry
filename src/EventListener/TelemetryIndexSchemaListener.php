@@ -1,14 +1,5 @@
 <?php
 
-/*
- * This file is part of the Sylius package.
- *
- * (c) Sylius Sp. z o.o.
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
 declare(strict_types=1);
 
 namespace Sylius\Telemetry\EventListener;
@@ -18,7 +9,8 @@ use Doctrine\DBAL\Schema\Index;
 use Doctrine\ORM\Tools\Event\GenerateSchemaEventArgs;
 
 /**
- * Copy of the listener from sylius/telemetry 1.1.1 (MIT). It sends no data.
+ * Based on the listener from sylius/telemetry 1.1.1, (c) Sylius Sp. z o.o., MIT license.
+ * It sends no data.
  *
  * Sylius core (2.2.14 and newer) registers it as the "sylius.listener.telemetry_index_schema"
  * service. It keeps the IDX_TELEMETRY_ORDER_STATS index (added by core migrations) in the
@@ -33,7 +25,7 @@ final class TelemetryIndexSchemaListener
 
     private const INDEX_NAME = 'IDX_TELEMETRY_ORDER_STATS';
 
-    public function __construct(private Connection $connection)
+    public function __construct(private readonly Connection $connection)
     {
     }
 

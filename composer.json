@@ -4,7 +4,7 @@
   "description": "Telemetry deintegration for official Sylius plugins",
   "license": "MIT",
   "require": {
-    "php": "^8.0",
+    "php": "^8.1",
     "symfony/dependency-injection": "^5.4 || ^6.0 || ^7.0 || ^8.0"
   },
   "require-dev": {
